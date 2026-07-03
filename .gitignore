@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.sqlite3
+*.db
+dashboard_runs/
+output/
+Models/*.joblib
+Weather prediction/Weather_dataset/WeatherPrediction/Models/*.joblib
+Weather prediction/Weather_dataset/WeatherPrediction/Results/
+Solar_EV_Energy/output/
+Route_Analysis_Optimization/dashboard_runs/
+Route_Analysis_Optimization/output/
+EV_Agentic_AI/models/artifacts/
